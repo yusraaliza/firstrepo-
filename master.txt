@@ -1,1 +1,3 @@
 My first trial on git notepad created.
+
+Adding new content to existing once second time.
